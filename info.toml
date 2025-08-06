@@ -1,0 +1,10 @@
+fontform = "Serif"
+license = "OFL"
+published = 2011
+foundry = "The League of Moveable Type"
+family = "Linden Hill"
+summary = "Linden Hill is a digital version of Frederic Goudy’s Deepdene. The package includes roman and italic."
+
+[[designer]]
+name = "Barry Schwartz"
+website = "http://www.crudfactory.com"
